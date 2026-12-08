@@ -1,5 +1,7 @@
 # Crane Hook Stress Analysis (Analytical vs. FEA)
 
+[![Verify Analytical Scripts](https://github.com)](https://github.com)
+
 A structural mechanics study comparing **Winkler–Bach curved beam theory** with **3D Finite Element Analysis (FEA)** to evaluate stress distribution, deformation, and factor of safety across a crane hook subjected to a **5-ton (49,050 N)** lifting load.
 
 > **Academic Context:** B.Tech Mini Project, Department of Mechanical Engineering, **IIEST Shibpur** (December 2025).  
@@ -65,6 +67,8 @@ A structural mechanics study comparing **Winkler–Bach curved beam theory** wit
 
 ```text
 crane-hook-analysis/
+├── .github/workflows/
+│   └── ci.yml                          # Automated script verification workflow
 ├── analytical/
 │   ├── winkler_bach.py                 # Analytical curved-beam stress solver
 │   └── plot_stress.py                  # Stress distribution plotting script
@@ -104,4 +108,6 @@ crane-hook-analysis/
 
 ---
 
-
+## Team & Supervision
+* **Authors:** Tumati Sri Sasi Varun Reddy, Shiamani RaviShanker Gutte, Komma Abhishikit, Kompella Venkat Subramanyam
+* **Supervisor:** Prof. Snehasish Bhattacharjee, Department of Mechanical Engineering, IIEST Shibpur
