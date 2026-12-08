@@ -1,5 +1,25 @@
-G-G  sigma=27.74 MPa  FOS=23.5
-H-H  sigma=48.19 MPa  FOS=13.53
-A-A  A=3064.2 R=64.815 rn=57.401 e=7.414
-     sigma_inner=105.57 MPa  sigma_outer=-47.43 MPa  FOS=6.18
-FEA  max von-Mises=163 MPa  FOS=4.0  (analytical/FEA = 0.65)
+=== Crane Hook Analytical Stress Summary ===
+Design Load P                = 49,050 N
+Material Yield Strength      = 652.0 MPa
+
+--- Section G-G' (Load Application, Pure Tension) ---
+Area A_GG'                   = 1768.00 mm^2
+Direct Stress                = 27.74 MPa
+Factor of Safety (G-G')      = 23.50
+
+--- Section H-H' (Tip Transition, Pure Tension) ---
+Area A_HH'                   = 1017.88 mm^2
+Direct Stress                = 48.19 MPa
+Factor of Safety (H-H')      = 13.53
+
+--- Section A-A' (Critical Curved Section, Winkler-Bach) ---
+Area A_AA'                   = 3064.16 mm^2
+Centroid Radius R            = 64.81 mm
+Neutral Axis Radius rn       = 57.40 mm
+Eccentricity e               = 7.41 mm
+Bending Moment M             = 3.179e+06 N*mm
+Inner Fibre Stress (tension) = 105.57 MPa
+Outer Fibre Stress (comp.)   = -47.43 MPa
+FOS (Analytical, A-A')       = 6.18
+FOS (FEA, 163 MPa)           = 4.00
+FEA / Analytical Stress Ratio= 1.54x
