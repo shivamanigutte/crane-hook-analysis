@@ -105,9 +105,3 @@ crane-hook-analysis/
    python analytical/winkler_bach.py
    python analytical/plot_stress.py
    ```
-
----
-
-## Team & Supervision
-* **Authors:** Tumati Sri Sasi Varun Reddy, Shiamani RaviShanker Gutte, Komma Abhishikit, Kompella Venkat Subramanyam
-* **Supervisor:** Prof. Snehasish Bhattacharjee, Department of Mechanical Engineering, IIEST Shibpur
