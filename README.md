@@ -11,13 +11,13 @@ A structural mechanics study comparing **Winkler–Bach curved beam theory** wit
 
 ## Key Specifications & Material Properties
 
-* **Design Load (\(P\)):** \(5000\text{ kg} \times 9.81\text{ m/s}^2 = 49,050\text{ N}\)
+* **Design Load (P):** 5000 kg × 9.81 m/s² = 49,050 N
 * **Material:** Forged Low-Alloy Steel — **EN19 / AISI 4140**
-  * **Yield Strength (\(\sigma_y\)):** \(652\text{ MPa}\)
-  * **Young's Modulus (\(E\)):** \(2.7 \times 10^5\text{ MPa}\)
-  * **Poisson's Ratio (\(\nu\)):** \(0.29\)
-  * **Density (\(\rho\)):** \(7,850\text{ kg/m}^3\)
-* **Critical Cross-Section (\(A\text{–}A'\)):** Trapezoidal section with \(R10\) corner fillets (\(r_i = 35\text{ mm}\), \(r_o = 105\text{ mm}\), \(h = 70\text{ mm}\), \(b_i = 65\text{ mm}\), \(b_o = 25\text{ mm}\), \(A = 3064.16\text{ mm}^2\))
+  * **Yield Strength (σ_y):** 652 MPa
+  * **Young's Modulus (E):** 2.7 × 10⁵ MPa
+  * **Poisson's Ratio (ν):** 0.29
+  * **Density (ρ):** 7,850 kg/m³
+* **Critical Cross-Section (A–A'):** Trapezoidal section with R10 corner fillets (r_i = 35 mm, r_o = 105 mm, h = 70 mm, b_i = 65 mm, b_o = 25 mm, A = 3064.16 mm²)
 
 ---
 
@@ -25,21 +25,21 @@ A structural mechanics study comparing **Winkler–Bach curved beam theory** wit
 
 ### Cross-Sectional Analytical Results (Winkler–Bach Theory)
 
-| Section | Location / Geometry | Area (\(\text{mm}^2\)) | Max Stress (\(\text{MPa}\)) | Factor of Safety (FOS) |
+| Section | Location / Geometry | Area (mm²) | Max Stress (MPa) | Factor of Safety (FOS) |
 | :--- | :--- | :---: | :---: | :---: |
-| **\(G\text{–}G'\)** | Load Application (Trapezoidal, pure tension) | \(1768.00\) | \(27.74\) | \(23.50\) |
-| **\(H\text{–}H'\)** | Tip Transition (Circular, \(\varnothing 36\text{ mm}\), pure tension) | \(1017.88\) | \(48.19\) | \(13.52\) |
-| **\(A\text{–}A'\)** | **Critical Curved Section** (Inner fiber tension) | \(3064.16\) | **\(105.33\)** | **\(6.19\)** |
+| **G–G'** | Load Application (Trapezoidal, pure tension) | 1768.00 | 27.74 | 23.50 |
+| **H–H'** | Tip Transition (Circular, Ø36 mm, pure tension) | 1017.88 | 48.19 | 13.52 |
+| **A–A'** | **Critical Curved Section** (Inner fiber tension) | 3064.16 | **105.33** | **6.19** |
 
-*(At critical section \(A\text{–}A'\): centroid radius \(R = 64.81\text{ mm}\), neutral axis radius \(r_n = 57.38\text{ mm}\), eccentricity \(e = 7.43\text{ mm}\), and outer-fiber compressive stress \(\sigma_o = -47.34\text{ MPa}\).)*
+*(At critical section A–A': centroid radius R = 64.81 mm, neutral axis radius r_n = 57.38 mm, eccentricity e = 7.43 mm, and outer-fiber compressive stress σ_o = −47.34 MPa.)*
 
 ### Analytical vs. Numerical (FEA) Comparison
 
-| Metric | Analytical (Winkler–Bach) | 3D FEA Simulation (\(1\text{ mm}\) mesh) | Notes |
+| Metric | Analytical (Winkler–Bach) | 3D FEA Simulation (1 mm mesh) | Notes |
 | :--- | :---: | :---: | :--- |
-| **Peak Stress** | \(105.33\text{ MPa}\) (inner fiber) | **\(163.0\text{ MPa}\)** (Von Mises) | FEA captures 3D curvature & local fillet stress concentration |
-| **Factor of Safety** | \(6.19\) | **\(4.00\)** | Well within safe operating limits under \(5\text{ ton}\) load |
-| **Max Deformation** | — | **\(0.289\text{ mm}\)** (at tip) | Minimal deflection; reaction force (\(48,761\text{ N}\)) matches load |
+| **Peak Stress** | 105.33 MPa (inner fiber) | **163.0 MPa** (Von Mises) | FEA captures 3D curvature & local fillet stress concentration |
+| **Factor of Safety** | 6.19 | **4.00** | Well within safe operating limits under 5-ton load |
+| **Max Deformation** | — | **0.289 mm** (at tip) | Minimal deflection; reaction force (48,761 N) matches load |
 
 ---
 
@@ -53,11 +53,11 @@ A structural mechanics study comparing **Winkler–Bach curved beam theory** wit
 
 ### 2. Analytical Stress Profile & FEA Contours
 
-| Winkler–Bach Stress Distribution | Von Mises Stress (\(163\text{ MPa}\) max) |
+| Winkler–Bach Stress Distribution | Von Mises Stress (163 MPa max) |
 | :---: | :---: |
 | ![Winkler-Bach Stress Plot](images/winkler_bach_stress.png) | ![FEA Stress](images/fea-35.png) |
 
-| Total Deformation (\(0.289\text{ mm}\) max) | Factor of Safety (\(4.0\) min) |
+| Total Deformation (0.289 mm max) | Factor of Safety (4.0 min) |
 | :---: | :---: |
 | ![FEA Deformation](images/fea-36.png) | ![FEA FOS](images/fea-37.png) |
 
