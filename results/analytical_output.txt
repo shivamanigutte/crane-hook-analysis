@@ -1,0 +1,5 @@
+G-G  sigma=27.74 MPa  FOS=23.5
+H-H  sigma=48.19 MPa  FOS=13.53
+A-A  A=3064.2 R=64.815 rn=57.401 e=7.414
+     sigma_inner=105.57 MPa  sigma_outer=-47.43 MPa  FOS=6.18
+FEA  max von-Mises=163 MPa  FOS=4.0  (analytical/FEA = 0.65)
